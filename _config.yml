@@ -5,6 +5,9 @@ description: Sistema completo de cardápio digital com QR Code e automação de 
 timezone: America/Sao_Paulo
 lang: pt-BR
 
+# Analytics — Measurement ID do Google Analytics 4 (deixe vazio para desativar)
+ga4_id: G-ZCHMPB148C
+
 # Build settings
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title/
