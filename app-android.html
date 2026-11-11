@@ -1,0 +1,95 @@
+---
+layout: default
+title: App ORDRX para Android - Download para a equipe do restaurante
+description: "Baixe o app ORDRX para Android: o app da equipe do restaurante, com impressão de pedidos por Bluetooth, USB e rede. Seus clientes continuam sem precisar instalar nada."
+keywords: "app ordrx android, baixar app ordrx, apk ordrx, app garçom, app restaurante android, impressora térmica bluetooth restaurante"
+permalink: /app-android/
+canonical: "https://ordrx.ai/app-android/"
+og_title: "App ORDRX para Android"
+og_description: "O app da equipe do restaurante: pedidos, mesas e impressão direto do celular ou tablet Android."
+robots: index,follow
+---
+
+{% assign app = site.data.app_android %}
+{% assign atual = app.versoes | first %}
+
+<section class="legal-page">
+  <div class="container">
+    <div class="legal-content">
+      <h1>App ORDRX para Android</h1>
+      <p class="legal-date">O app da equipe do restaurante: garçom, gerente e impressão de pedidos.</p>
+
+      <div class="app-download-card">
+        {% if atual.url %}
+          <a
+            href="{{ atual.url }}"
+            class="btn-large btn-gradient app-download-button"
+            onclick="if (typeof gtag === 'function') { gtag('event', 'download_app_android', { versao: '{{ atual.versao }}' }); }"
+          >
+            Baixar app Android
+          </a>
+          <p class="app-download-meta">
+            Versão {{ atual.versao }} • {{ atual.tamanho_mb }} MB • publicada em {{ atual.data | date: "%d/%m/%Y" }}
+          </p>
+          <p class="app-download-meta">Requer Android 7.0 ou mais novo.</p>
+          <p class="app-download-hash">
+            Código de verificação (SHA-256):<br />
+            <code>{{ atual.sha256 }}</code>
+          </p>
+        {% else %}
+          <p class="app-download-meta">
+            O download estará disponível em breve. Enquanto isso, fale com a gente pelo
+            <a href="https://wa.me/5521993813062" target="_blank" rel="noopener noreferrer">WhatsApp</a>.
+          </p>
+        {% endif %}
+      </div>
+
+      <div class="legal-section">
+        <h2>Para quem é este app</h2>
+        <p>
+          O app é para a <strong>equipe do restaurante</strong>: garçons e gerentes usam no celular ou tablet
+          para acompanhar mesas e pedidos e para <strong>imprimir pedidos</strong> em impressoras térmicas por
+          Bluetooth, USB ou rede.
+        </p>
+        <p>
+          <strong>Seus clientes não precisam instalar nada.</strong> Eles continuam pedindo pelo cardápio digital,
+          escaneando o QR Code da mesa e usando o navegador do próprio celular.
+        </p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Como instalar</h2>
+        <ol>
+          <li>No celular ou tablet Android, toque em <strong>Baixar app Android</strong>.</li>
+          <li>Abra o arquivo <strong>ordrx.apk</strong> pela notificação do download ou pela pasta <em>Downloads</em>.</li>
+          <li>
+            Se o Android avisar que a instalação está bloqueada, toque em <strong>Configurações</strong> e ative
+            <strong>Permitir desta fonte</strong> para o navegador. Depois volte e toque em <strong>Instalar</strong>.
+          </li>
+          <li>Abra o app <strong>OrdrX</strong> e entre com o mesmo e-mail e senha do sistema.</li>
+        </ol>
+      </div>
+
+      <div class="legal-section">
+        <h2>Atualizações</h2>
+        <p>
+          Quando sair uma versão nova, baixe por esta página e instale por cima: seus dados e configurações
+          continuam lá.
+        </p>
+        <p>
+          Se você usava uma versão antiga baixada pelo painel do sistema e o Android mostrar
+          <strong>"App não instalado"</strong>, desinstale o app antigo uma única vez e instale este. Depois
+          disso, as próximas atualizações instalam normalmente por cima.
+        </p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Precisa de ajuda?</h2>
+        <p>
+          Fale com a gente pelo
+          <a href="https://wa.me/5521993813062" target="_blank" rel="noopener noreferrer">WhatsApp</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

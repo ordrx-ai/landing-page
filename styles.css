@@ -5418,3 +5418,34 @@ body.lightbox-open {
   padding-right: 1.5rem;
   font-size: 1.3rem;
 }
+
+/* ========================================
+   App Android (download)
+   ======================================== */
+.app-download-card {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  margin-bottom: 2.5rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+}
+
+.app-download-button {
+  margin-bottom: 1.25rem;
+}
+
+.app-download-meta {
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.app-download-hash {
+  margin-top: 1rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.app-download-hash code {
+  word-break: break-all;
+}
