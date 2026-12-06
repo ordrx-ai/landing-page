@@ -1,0 +1,117 @@
+---
+layout: default
+title: App Android para a equipe do restaurante - ORDRX
+description: Baixe o app OrdrX para Android. Feito para a equipe do restaurante (garçom, gerente e impressora). Veja como instalar passo a passo.
+permalink: /app-android/
+robots: index,follow
+---
+{% assign app = site.data.app_android %}
+{% assign atual = app.versoes | first %}
+{% if app.url_download %}
+  {% assign link_download = app.url_download %}
+{% else %}
+  {% assign link_download = "https://github.com/ordrx-ai/landing-page/releases/latest/download/ordrx.apk" %}
+{% endif %}
+
+<section class="legal-page app-android-page">
+  <div class="container">
+    <div class="legal-content">
+      <h1>App OrdrX para Android</h1>
+      <p class="legal-date">
+        Para a <strong>equipe do restaurante</strong>: garçom, gerente e impressora.
+        Os clientes não precisam instalar nada, eles pedem pelo QR Code da mesa.
+      </p>
+
+      <div class="app-android-card">
+        <div class="app-android-info">
+          {% if atual %}
+          <p class="app-android-versao">Versão {{ atual.versao }}</p>
+          <p class="app-android-detalhes">
+            Publicada em {{ atual.data | date: "%d/%m/%Y" }}
+            &middot; {{ atual.tamanho_mb | replace: ".", "," }}&nbsp;MB
+            &middot; Android&nbsp;7.0 ou mais novo
+          </p>
+          {% else %}
+          <p class="app-android-versao">Última versão</p>
+          <p class="app-android-detalhes">Android&nbsp;7.0 ou mais novo</p>
+          {% endif %}
+        </div>
+        <a
+          href="{{ link_download }}"
+          class="btn-large btn-gradient app-android-botao"
+          id="baixarAppAndroid"
+          rel="nofollow"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Baixar o app
+        </a>
+      </div>
+
+      <div class="legal-section">
+        <h2>Como instalar</h2>
+        <ol>
+          <li>Abra esta página <strong>no celular ou tablet Android</strong> onde o app vai ser usado.</li>
+          <li>Toque em <strong>Baixar o app</strong>. Se o navegador avisar que o arquivo pode ser perigoso, toque em <strong>Baixar mesmo assim</strong>.</li>
+          <li>Quando o download terminar, toque na notificação ou abra o arquivo <strong>ordrx.apk</strong> na pasta Downloads.</li>
+          <li>
+            Se aparecer a mensagem de que o celular não permite instalar apps desta fonte, toque em
+            <strong>Configurações</strong>, ative <strong>Permitir desta fonte</strong> e volte.
+          </li>
+          <li>Toque em <strong>Instalar</strong> e depois em <strong>Abrir</strong>.</li>
+          <li>Entre com o e-mail e a senha que você já usa no OrdrX.</li>
+        </ol>
+      </div>
+
+      <div class="legal-section">
+        <h2>Já tinha o app instalado?</h2>
+        <p>
+          Se o app que está no aparelho foi baixado pelo painel do OrdrX ou recebido por outro caminho
+          (WhatsApp, por exemplo), <strong>desinstale esse app antes</strong>. Senão, o Android mostra a mensagem
+          <strong>"App não instalado"</strong>. Isso só acontece na primeira vez que você instala por esta página:
+          as próximas atualizações instalam por cima.
+        </p>
+        <p>
+          Para desinstalar, segure o ícone do OrdrX, toque em <strong>Desinstalar</strong> e confirme.
+          Depois, siga o passo a passo acima e entre de novo com seu e-mail e senha.
+        </p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Como atualizar</h2>
+        <p>
+          Quando sair uma versão nova, volte a esta página e baixe de novo. O app novo instala por cima do antigo,
+          sem perder o login.
+        </p>
+      </div>
+
+      {% if atual.sha256 %}
+      <details class="app-android-tecnico">
+        <summary>Informações técnicas</summary>
+        <p>Código da versão: {{ atual.version_code }}</p>
+        <p>SHA-256 do arquivo: <code>{{ atual.sha256 }}</code></p>
+      </details>
+      {% endif %}
+
+      <div class="legal-footer">
+        <p>
+          Dúvidas na instalação? Fale com a gente pelo
+          <a href="https://wa.me/5521993813062" target="_blank" rel="noopener noreferrer">WhatsApp</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.getElementById("baixarAppAndroid").addEventListener("click", function () {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "download_app_android", {
+        versao: "{% if atual %}{{ atual.versao }}{% endif %}",
+      });
+    }
+  });
+</script>
