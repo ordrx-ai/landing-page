@@ -1,7 +1,17 @@
 {
   "url_download": "https://github.com/ordrx-ai/landing-page/releases/latest/download/ordrx.apk",
-  "atualizado_em": "2026-12-06T22:54:16.492Z",
+  "atualizado_em": "2026-12-07T22:10:50.543Z",
   "versoes": [
+    {
+      "versao": "1.28.0",
+      "version_code": 3647407,
+      "tag": "android-v1.28.0",
+      "data": "2026-12-07",
+      "tamanho_bytes": 8105391,
+      "tamanho_mb": "7.7",
+      "sha256": "d7def4511f50f3c37e9e249736f76580e51377eda09795ab24865d7615773719",
+      "url": "https://github.com/ordrx-ai/landing-page/releases/download/android-v1.28.0/ordrx.apk"
+    },
     {
       "versao": "1.27.1",
       "version_code": 3646012,
